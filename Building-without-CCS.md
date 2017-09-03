@@ -1,0 +1,1 @@
+It might be much easier and/or simpler to just skip CCS and build using makefiles. Here's a very helpful blog post: http://chrisrm.com/howto-develop-on-the-ti-tiva-launchpad-using-linux/
