@@ -8,4 +8,6 @@ Next, you need to install tivaware which provides driver libs for the launchpad 
 
 It looks like it's not necessary to recompile the libs (driverlib etc). It just works.
 
-NOTE: I had to do this whole process twice before I got it working properley. The first time I only installed CCS in the VM, and not tivaware etc. After all this I got linker errors and compiler warnings for stuff in `driverlib/rom.h`. Then eventually CCS wouldn't start at all.
+## Problems
+*  I had to do this whole process twice before I got it working properley. The first time I only installed CCS in the VM, and not tivaware etc. After all this I got linker errors and compiler warnings for stuff in `driverlib/rom.h`. Then eventually CCS wouldn't start at all.
+*  When importing a project, there are usually linker errors related to uartstdio symbols. This is because uartstdio.c is usually included as a virtual link with a hardcoded absolute path for some reason. So, delete `utils/uartstdio.c` and recreate the link to the file in TivaWare.
